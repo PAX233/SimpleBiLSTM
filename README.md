@@ -1,0 +1,4 @@
+- 一个简单的BiLSTM应用项目，用于电影评论情感分类，正确率86%
+- A simple BiLSTM application project for sentiment classification of movie reviews, with an accuracy rate of 86%.
+- 数据集来源：http://ai.stanford.edu/~amaas/data/sentiment/
+- Dataset source: http://ai.stanford.edu/~amaas/data/sentiment/
